@@ -85,6 +85,7 @@ I care about **performance, correctness, and system design**, not just writing c
 
 - LinkedIn: https://www.linkedin.com/in/krishnajith-u-s-660992228/
 - Email: krishnajithdev673@gmail.com
+- Medium : https://medium.com/@krishnajithdev673
 
 ---
 
